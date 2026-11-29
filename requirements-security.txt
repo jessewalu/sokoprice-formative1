@@ -3,4 +3,4 @@
 # Pinned so a new release can never silently change what the pipeline checks.
 pip-audit==2.10.1
 bandit==1.9.4
-checkov==3.4.3
+checkov==3.4.11
